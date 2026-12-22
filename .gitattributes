@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.webp binary
+*.mp3 binary
+*.jpg binary
+*.png binary
+docs/assets/** linguist-generated=true -diff

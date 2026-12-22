@@ -1,0 +1,13 @@
+.forest-resident, .forest-resident *, .forest-resident-celebration { pointer-events: none; user-select: none; }
+.forest-resident { filter: brightness(.9) saturate(.9); }
+.forest-resident-shadow { fill: #233c2e; opacity: .2; }
+.forest-resident-celebration { opacity: .65; }
+.forest-resident-legend { margin-top: 13px; padding-top: 12px; border-top: 1px solid #85a57344; }
+.forest-resident-legend > strong { display: block; color: #edf2d8; font-size: 12px; font-weight: 550; }
+.forest-resident-legend > p { margin: 5px 0 9px; color: #c0d3b1; font-size: 11px; line-height: 1.65; }
+.forest-resident-thresholds { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 10px; font-size: 12px; }
+.forest-resident-thresholds > span { display: flex; align-items: center; justify-content: space-between; gap: 7px; color: #a9bd9b; }
+.forest-resident-thresholds > span[data-unlocked=true] { color: #ebedbe; }
+.forest-resident-thresholds small { font-size: 10px; opacity: .8; white-space: nowrap; }
+.forest-resident-celebration-label { display: block; margin-top: 10px; color: #ceddc0; font-size: 11px; }
+@media (prefers-reduced-motion: reduce) { .forest-resident-celebration { display: none; } }

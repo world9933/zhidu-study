@@ -1,0 +1,47 @@
+知度 · 学习森林｜自然雨声来源
+
+All four recordings below are released under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+garden-rain-thunder.mp3 — 雨幕与远雷 (default)
+Original: Rain and distant thunder 1 by vilmuhametshin
+Source: https://freesound.org/people/vilmuhametshin/sounds/577846/
+Public HQ preview: https://cdn.freesound.org/previews/577/577846_10548058-hq.mp3
+Recording: 169.238 seconds, stereo 44.1 kHz, garden rain and distant thunder.
+Adaptation: remove sub-bass rumble, soften high frequencies, gently reduce thunder/rain
+level differences, limit peaks, encode stereo MP3 at 160 kbps.
+Playback adds a 2.5-second equal-power loop crossfade.
+Processing: highpass=f=35,highshelf=f=2600:g=-3,volume=10,
+acompressor=threshold=0.04:ratio=4:attack=80:release=1600:makeup=3:knee=4:link=average:detection=rms,
+alimiter=limit=0.85:level=0
+Master validation: decoded RMS -20.60 dBFS, sample peak -1.77 dBFS,
+zero clipped samples; median/loudest one-second RMS -21.29/-16.97 dBFS.
+These are technical checks, not a subjective listening rating.
+
+light-rain.mp3 — 轻柔细雨
+Original: Light Rain by soundrecorder7
+Source: https://freesound.org/people/soundrecorder7/sounds/167034/
+Public HQ preview: https://cdn.freesound.org/previews/167/167034_2328971-hq.mp3
+
+indoor-rain.mp3 — 窗边听雨
+Original: Rain from Indoors - Perfect loop by samesamesame
+Source: https://freesound.org/people/samesamesame/sounds/242889/
+Public HQ preview: https://cdn.freesound.org/previews/242/242889_4047489-hq.mp3
+
+roof-gutter-rain.mp3 — 屋檐雨滴
+Original: Rain in the Gutter Loop by Ogrebane
+Source: https://opengameart.org/content/rain-gutter-loop
+Author download: https://opengameart.org/sites/default/files/rain-gutter-loop_0.mp3
+
+The Freesound files are public MP3 listening previews, not lossless originals.
+Playback retains stereo, normalizes the recording level, and blends a short loop seam.
+The three earlier MP3 files are included unmodified. The new default is the CC0 adaptation
+described above. All four are included in both web and standalone builds.
+
+Rainy Mood is linked only as an external listening destination. Clicking the original-sound
+link pauses the local player and opens its official site in a normal new tab. The app does
+not claim to observe or control playback in that external tab.
+No Rainy Mood audio, branding, or website code is embedded or redistributed.
+This project is not affiliated with or endorsed by Rainy Mood.
+Terms checked: https://www.rainymood.com/about.php
+Source and license checks: 2026-10-06, Asia/Shanghai.
